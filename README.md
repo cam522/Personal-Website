@@ -34,10 +34,7 @@ Then open `http://localhost:3000` in a browser. The backend serves the website a
 │   └── projects.html
 ├── css/
 │   └── style.css
-├── images/
-│   ├── Cameron-CV.pdf
-│   └── server.jpg
-└── backend/
-    ├── package.json
-    └── server.js
+└── images/
+    ├── Cameron-CV.pdf
+    └── server.jpg
 ```
