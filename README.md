@@ -1,6 +1,10 @@
 # Cameron Wilson's Personal Website
 A simple personal portfolio website for Cameron Wilson, an IT student based in Christchurch, New Zealand. It introduces Cameron, highlights skills and projects, and provides contact details and a CV.
 
+## Hosting
+This website is hosted on Cloudfare pages and is available to view via this link: https://cameronwilson.nz
+
+
 ## Pages
 - **Home** — Introduction and overview of the website.
 - **About Me** — Skills and interests.
@@ -11,23 +15,13 @@ A simple personal portfolio website for Cameron Wilson, an IT student based in C
 - HTML
 - CSS
 - JavaScript
-- Node.js and Express
-
-## View locally
-Start the backend from the `backend` directory:
-
-```sh
-npm install
-npm start
-```
-
-Then open `http://localhost:3000` in a browser. The backend serves the website and provides the projects API at `http://localhost:3000/projects`. Keep the backend running while browsing; opening the HTML files directly will not load backend data.
 
 ## Project structure
 ```text
 
 ├── index.html
 ├── script.js
+├── amplify.yml
 ├── pages/
 │   ├── about.html
 │   ├── contact.html
