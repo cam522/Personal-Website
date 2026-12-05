@@ -4,6 +4,8 @@ A simple personal portfolio website for Cameron Wilson, an IT student based in C
 ## Hosting
 This website is hosted on Cloudfare pages and is available to view via this link: https://cameronwilson.nz
 
+## AI declaration
+My website was built using AI. I used GitHub copilot to help make the code and I also used chatGPT to give my a guide to making the website.
 
 ## Pages
 - **Home** — Introduction and overview of the website.
